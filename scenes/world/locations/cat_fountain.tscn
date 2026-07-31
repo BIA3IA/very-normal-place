@@ -1,0 +1,91 @@
+[gd_scene format=3 uid="uid://cwmiy02x1io38"]
+
+[ext_resource type="Texture2D" uid="uid://brrsqhxnctltt" path="res://assets/buildings/cat_fountain/animated/frame_000.png" id="1_jimj0"]
+[ext_resource type="Texture2D" uid="uid://b0iuic2hcm1l5" path="res://assets/buildings/cat_fountain/animated/frame_001.png" id="2_vaym3"]
+[ext_resource type="Texture2D" uid="uid://sye1bb8uypsc" path="res://assets/buildings/cat_fountain/animated/frame_002.png" id="3_hf67g"]
+[ext_resource type="Texture2D" uid="uid://ba1uxynh4bnk2" path="res://assets/buildings/cat_fountain/animated/frame_003.png" id="4_s2gks"]
+[ext_resource type="Texture2D" uid="uid://dbdaaicfaymgs" path="res://assets/buildings/cat_fountain/animated/frame_004.png" id="5_x5nx8"]
+[ext_resource type="Texture2D" uid="uid://bv804o1ic1dh3" path="res://assets/buildings/cat_fountain/animated/frame_005.png" id="6_0hflu"]
+[ext_resource type="Texture2D" uid="uid://dolk3acli6jh4" path="res://assets/buildings/cat_fountain/animated/frame_006.png" id="7_vtlyg"]
+[ext_resource type="Texture2D" uid="uid://c35pwkxwaet2p" path="res://assets/buildings/cat_fountain/animated/frame_007.png" id="8_plkf0"]
+[ext_resource type="Texture2D" uid="uid://bdjsq0my045wx" path="res://assets/buildings/cat_fountain/animated/frame_008.png" id="9_4plel"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_icgla"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_jimj0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_vaym3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hf67g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_s2gks")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_x5nx8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0hflu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vtlyg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_plkf0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4plel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_plkf0")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_4plel")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_vtlyg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_0hflu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_x5nx8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_hf67g")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_s2gks")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_vaym3")
+}, {
+"duration": 1.0,
+"texture": ExtResource("1_jimj0")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 8.0
+}]
+
+[node name="Node2D" type="Node2D" unique_id=1545846265]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=323694455]
+position = Vector2(-1, -21)
+sprite_frames = SubResource("SpriteFrames_icgla")
+animation = &"idle"
+autoplay = "idle"
+frame_progress = 0.28570956
+
+[node name="BuildingCollision" type="StaticBody2D" parent="." unique_id=333553976]
+position = Vector2(-9.799988, -103.8)
+scale = Vector2(1.9, 1.9)
+
+[node name="CollisionPolygon2D" type="CollisionPolygon2D" parent="BuildingCollision" unique_id=1576492280]
+position = Vector2(5.1578884, 98.315796)
+scale = Vector2(0.5263158, 0.5263158)
+polygon = PackedVector2Array(21, 7, 45, 3, 105, -32, 104, -82, 93, -88, 94, -98, 22, -129, -40, -130, -95, -97, -96, -88, -107, -81, -107, -32, -45, 5, -17, 7)

@@ -1,0 +1,87 @@
+[gd_scene format=3 uid="uid://uj5i6lhfic8r"]
+
+[ext_resource type="Texture2D" uid="uid://q1u6alos5xrp" path="res://assets/buildings/clock_tower/animated/frame_000.png" id="1_3a8l6"]
+[ext_resource type="Texture2D" uid="uid://c76uupi86aam7" path="res://assets/buildings/clock_tower/animated/frame_001.png" id="2_1ew54"]
+[ext_resource type="Texture2D" uid="uid://dpxe8js6mwmos" path="res://assets/buildings/clock_tower/animated/frame_002.png" id="3_6qgc8"]
+[ext_resource type="Texture2D" uid="uid://dfp00g66wpc3p" path="res://assets/buildings/clock_tower/animated/frame_003.png" id="4_citjg"]
+[ext_resource type="Texture2D" uid="uid://2af1ftco2vro" path="res://assets/buildings/clock_tower/animated/frame_004.png" id="5_7aecu"]
+[ext_resource type="Texture2D" uid="uid://dfy065b1tlwj0" path="res://assets/buildings/clock_tower/animated/frame_005.png" id="6_txviv"]
+[ext_resource type="Texture2D" uid="uid://vvv2wmmhcofn" path="res://assets/buildings/clock_tower/animated/frame_006.png" id="7_8umeb"]
+[ext_resource type="Texture2D" uid="uid://b0cr1hrroqvxw" path="res://assets/buildings/clock_tower/animated/frame_007.png" id="8_drc3w"]
+[ext_resource type="Texture2D" uid="uid://5utmyx2du0x2" path="res://assets/buildings/clock_tower/animated/frame_008.png" id="9_keiaa"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_myu6t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("1_3a8l6")
+}, {
+"duration": 1.0,
+"texture": ExtResource("2_1ew54")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_6qgc8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_citjg")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_7aecu")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_txviv")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_8umeb")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_drc3w")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_keiaa")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 8.0
+}]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_m4afj"]
+size = Vector2(18.947376, 41.57895)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_bx3g3"]
+size = Vector2(14.210526, 16.31578)
+
+[sub_resource type="ConvexPolygonShape2D" id="ConvexPolygonShape2D_6qgc8"]
+points = PackedVector2Array(46.421066, -74.105286, -0.4210434, -67.7895, -0.9473591, -74.105286)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_isfmq"]
+size = Vector2(113.1579, 24.210527)
+
+[node name="ClockTower" type="Node2D" unique_id=315228519]
+
+[node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=715012742]
+position = Vector2(-8, -188)
+scale = Vector2(2, 2)
+sprite_frames = SubResource("SpriteFrames_myu6t")
+animation = &"idle"
+autoplay = "idle"
+
+[node name="BuildingCollision" type="StaticBody2D" parent="." unique_id=2145938299]
+position = Vector2(-9.799988, -186.8)
+scale = Vector2(1.9, 1.9)
+
+[node name="CollisionShape2D3" type="CollisionShape2D" parent="BuildingCollision" unique_id=820978459]
+position = Vector2(67.26316, 80.68422)
+shape = SubResource("RectangleShape2D_m4afj")
+
+[node name="CollisionShape2D2" type="CollisionShape2D" parent="BuildingCollision" unique_id=1423445693]
+position = Vector2(3.315783, 104.89476)
+shape = SubResource("RectangleShape2D_bx3g3")
+
+[node name="CollisionShape2D4" type="CollisionShape2D" parent="BuildingCollision" unique_id=1452353252]
+position = Vector2(10.84209, 172.42108)
+shape = SubResource("ConvexPolygonShape2D_6qgc8")
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BuildingCollision" unique_id=600432058]
+position = Vector2(5.421045, 86.21054)
+shape = SubResource("RectangleShape2D_isfmq")
