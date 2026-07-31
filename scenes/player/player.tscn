@@ -677,9 +677,13 @@ motion_mode = 1
 script = ExtResource("1_5gtgg")
 
 [node name="AnimatedSprite2D" type="AnimatedSprite2D" parent="." unique_id=885400243]
+position = Vector2(1, -29)
 sprite_frames = SubResource("SpriteFrames_myrg7")
 animation = &"run_west"
 
 [node name="CollisionShape2D" type="CollisionShape2D" parent="." unique_id=457119551]
-position = Vector2(-1, 27.5)
+position = Vector2(0, -1.5)
 shape = SubResource("RectangleShape2D_myu6t")
+
+[node name="Camera2D" type="Camera2D" parent="." unique_id=565165167]
+position = Vector2(1, -29)

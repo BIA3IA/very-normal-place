@@ -1,0 +1,21 @@
+[gd_scene format=3 uid="uid://c7ok4ikgid24a"]
+
+[ext_resource type="Texture2D" uid="uid://kyo6chmg4sii" path="res://assets/buildings/biancas_house/base.png" id="1_q38hu"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_myu6t"]
+size = Vector2(190.52632, 42.10526)
+
+[node name="BiancasHouse" type="Node2D" unique_id=1587951491]
+
+[node name="Sprite2D" type="Sprite2D" parent="." unique_id=728866117]
+position = Vector2(-9.799988, -186.8)
+scale = Vector2(1.9, 1.9)
+texture = ExtResource("1_q38hu")
+
+[node name="BuildingCollision" type="StaticBody2D" parent="." unique_id=1121465725]
+position = Vector2(-9.799988, -186.8)
+scale = Vector2(1.9, 1.9)
+
+[node name="CollisionShape2D" type="CollisionShape2D" parent="BuildingCollision" unique_id=1584650160]
+position = Vector2(4.736847, 80)
+shape = SubResource("RectangleShape2D_myu6t")
