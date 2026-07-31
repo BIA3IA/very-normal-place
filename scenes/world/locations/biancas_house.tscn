@@ -1,16 +1,61 @@
 [gd_scene format=3 uid="uid://c7ok4ikgid24a"]
 
-[ext_resource type="Texture2D" uid="uid://kyo6chmg4sii" path="res://assets/buildings/biancas_house/base.png" id="1_q38hu"]
+[ext_resource type="Texture2D" uid="uid://cxj1i622dadl" path="res://assets/buildings/biancas_house/animated/frame_000.png" id="2_adhx7"]
+[ext_resource type="Texture2D" uid="uid://b5jws43st65ix" path="res://assets/buildings/biancas_house/animated/frame_001.png" id="3_qll8i"]
+[ext_resource type="Texture2D" uid="uid://mhni74el7cvn" path="res://assets/buildings/biancas_house/animated/frame_002.png" id="4_aqu8a"]
+[ext_resource type="Texture2D" uid="uid://g5vhwvfcrrve" path="res://assets/buildings/biancas_house/animated/frame_003.png" id="5_2ilns"]
+[ext_resource type="Texture2D" uid="uid://vvfjuyf13ri4" path="res://assets/buildings/biancas_house/animated/frame_004.png" id="6_cfqj8"]
+[ext_resource type="Texture2D" uid="uid://dm8xfrnsckm0q" path="res://assets/buildings/biancas_house/animated/frame_005.png" id="7_40q6v"]
+[ext_resource type="Texture2D" uid="uid://crryd5ahlcqeq" path="res://assets/buildings/biancas_house/animated/frame_006.png" id="8_5cw7i"]
+[ext_resource type="Texture2D" uid="uid://cdyw3eb1q3vim" path="res://assets/buildings/biancas_house/animated/frame_007.png" id="9_vu4xx"]
+[ext_resource type="Texture2D" uid="uid://djtphirfntpqe" path="res://assets/buildings/biancas_house/animated/frame_008.png" id="10_b2fao"]
+
+[sub_resource type="SpriteFrames" id="SpriteFrames_myu6t"]
+animations = [{
+"frames": [{
+"duration": 1.0,
+"texture": ExtResource("2_adhx7")
+}, {
+"duration": 1.0,
+"texture": ExtResource("3_qll8i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("4_aqu8a")
+}, {
+"duration": 1.0,
+"texture": ExtResource("5_2ilns")
+}, {
+"duration": 1.0,
+"texture": ExtResource("6_cfqj8")
+}, {
+"duration": 1.0,
+"texture": ExtResource("7_40q6v")
+}, {
+"duration": 1.0,
+"texture": ExtResource("8_5cw7i")
+}, {
+"duration": 1.0,
+"texture": ExtResource("9_vu4xx")
+}, {
+"duration": 1.0,
+"texture": ExtResource("10_b2fao")
+}],
+"loop": 1,
+"name": &"idle",
+"speed": 8.0
+}]
 
 [sub_resource type="RectangleShape2D" id="RectangleShape2D_myu6t"]
 size = Vector2(190.52632, 42.10526)
 
 [node name="BiancasHouse" type="Node2D" unique_id=1587951491]
 
-[node name="Sprite2D" type="Sprite2D" parent="." unique_id=728866117]
-position = Vector2(-9.799988, -186.8)
+[node name="HouseAnimatedSprite" type="AnimatedSprite2D" parent="." unique_id=1843428221]
+position = Vector2(-9.8, -186.8)
 scale = Vector2(1.9, 1.9)
-texture = ExtResource("1_q38hu")
+sprite_frames = SubResource("SpriteFrames_myu6t")
+animation = &"idle"
+autoplay = "idle"
 
 [node name="BuildingCollision" type="StaticBody2D" parent="." unique_id=1121465725]
 position = Vector2(-9.799988, -186.8)
